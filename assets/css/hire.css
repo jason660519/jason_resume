@@ -1,0 +1,89 @@
+/* Hiring call-to-action buttons (hero + contact section) */
+#hero .hero-cta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: -26px;
+  padding: 0 16px;
+}
+#hero .hero-pitch {
+  flex-basis: 100%;
+  text-align: center;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  margin-bottom: 6px;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+.hero-btn {
+  display: inline-block;
+  padding: 10px 24px;
+  border-radius: 50px;
+  border: 2px solid #149ddd;
+  background: rgba(4, 11, 20, 0.55);
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.3;
+  text-align: center;
+  transition: background 0.3s, border-color 0.3s;
+}
+.hero-btn:hover,
+.hero-btn:focus-visible {
+  background: #149ddd;
+  color: #fff;
+}
+.hero-btn-primary {
+  background: #149ddd;
+}
+.hero-btn-primary:hover,
+.hero-btn-primary:focus-visible {
+  background: #37b3ed;
+  border-color: #37b3ed;
+}
+a:focus-visible,
+button:focus-visible,
+.mobile-nav-toggle:focus-visible {
+  outline: 3px solid #37b3ed;
+  outline-offset: 2px;
+}
+
+.contact .contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 24px;
+}
+.contact .contact-actions .hero-btn {
+  background: #fff;
+  color: #149ddd;
+  padding: 8px 18px;
+  font-size: 14px;
+}
+.contact .contact-actions .hero-btn:hover,
+.contact .contact-actions .hero-btn:focus-visible,
+.contact .contact-actions .hero-btn-primary {
+  background: #149ddd;
+  color: #fff;
+}
+.contact .info a {
+  color: inherit;
+}
+.contact .info a:hover {
+  color: #149ddd;
+}
+
+@media (max-width: 768px) {
+  #hero .hero-cta {
+    margin-top: -20px;
+  }
+  #hero .hero-pitch {
+    font-size: 16px;
+  }
+  .hero-btn {
+    padding: 9px 18px;
+    font-size: 14px;
+  }
+}
