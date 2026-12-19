@@ -1,0 +1,85 @@
+/* Featured project showcase (portfolio section) */
+.ev-feature {
+  margin: 0 auto 40px;
+  padding: 28px;
+  border-radius: 14px;
+  background: var(--background-color, #fff);
+  box-shadow: 0 6px 28px rgba(4, 11, 20, 0.08);
+  border: 1px solid rgba(20, 157, 221, 0.18);
+}
+.ev-feature-tag {
+  display: inline-block;
+  padding: 3px 12px;
+  margin-bottom: 10px;
+  border-radius: 50px;
+  background: rgba(20, 157, 221, 0.12);
+  color: #149ddd;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.ev-feature h3 {
+  margin: 0 0 6px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.ev-feature-lede {
+  margin: 0 0 20px;
+  font-size: 16px;
+  opacity: 0.8;
+}
+.ev-feature-media {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 18px;
+}
+.ev-feature-media figure {
+  margin: 0;
+  min-width: 0;
+}
+.ev-feature-media video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 10px;
+  background: #dbe5eb;
+}
+.ev-feature-media figcaption {
+  margin-top: 8px;
+  font-size: 14px;
+  opacity: 0.75;
+}
+.ev-feature-caption {
+  margin: 0 0 18px;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.ev-feature .hero-btn {
+  background: #149ddd;
+  color: #fff;
+  padding: 8px 20px;
+  font-size: 14px;
+}
+.ev-feature .hero-btn:hover,
+.ev-feature .hero-btn:focus-visible {
+  background: #37b3ed;
+  border-color: #37b3ed;
+}
+
+@media (max-width: 768px) {
+  .ev-feature {
+    padding: 18px;
+    margin-bottom: 28px;
+  }
+  .ev-feature h3 {
+    font-size: 20px;
+  }
+  .ev-feature-media {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -57,6 +57,7 @@
   
   
   <link href="assets/css/hire.css" rel="stylesheet">
+  <link href="assets/css/featured.css" rel="stylesheet">
 </head>
 
 
@@ -490,6 +491,28 @@
           <h2 data-i18n="section.portfolio.title">Portfolio</h2>
           <p data-i18n="section.portfolio.desc">Completed Projects</p>
         </div>
+
+        <article class="ev-feature" id="featured-ev-lift" data-aos="fade-up">
+          <span class="ev-feature-tag">Featured &middot; AIYO</span>
+          <h3>Driverless EV car-lift parking</h3>
+          <p class="ev-feature-lede">A forward-looking parking design for future residential buildings.</p>
+          <div class="ev-feature-media">
+            <figure>
+              <video muted loop playsinline preload="none" width="1280" height="720"
+                poster="assets/video/aiyo-ev-lift-ground.jpg" data-src="assets/video/aiyo-ev-lift-ground.mp4"
+                >Animation: an autonomous EV drives up the driveway and descends in a vehicle lift</video>
+              <figcaption>Ground level: the EV drives straight in, waits in the hold zone and drops into the car lift.</figcaption>
+            </figure>
+            <figure>
+              <video muted loop playsinline preload="none" width="960" height="540"
+                poster="assets/video/aiyo-ev-lift-b1.jpg" data-src="assets/video/aiyo-ev-lift-b1.mp4"
+                >Animation: top-down basement plan, the EV drives from the lift to its parking bay</video>
+              <figcaption>Basement B1: the EV leaves the lift and drives itself to its assigned bay.</figcaption>
+            </figure>
+          </div>
+          <p class="ev-feature-caption">The electric vehicle parks itself: it drives straight in from the street, descends in a vehicle lift and drives to its assigned basement bay. With no ramps, the ground floor and basement are not given over to ramp circulation. Designed for a 17&nbsp;m-frontage Sydney infill site, using a point-cloud site model and an interactive 3D viewer built in AIYO.</p>
+          <a class="hero-btn" href="https://github.com/jason660519/AIYO" target="_blank" rel="noopener"><i class="bx bxl-github"></i> View AIYO on GitHub</a>
+        </article>
 
         <div class="row" data-aos="fade-up">
           <div class="col-lg-12 d-flex justify-content-center">
@@ -944,6 +967,7 @@
 
   <!-- Template Main JS File -->
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/featured-video.js" defer></script>
   
   <!-- Contact Form JavaScript -->
   <script>

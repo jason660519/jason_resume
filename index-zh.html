@@ -51,6 +51,7 @@
   <link href="themes/futuristic-tech.css" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Rajdhani:wght@600&display=swap" rel="stylesheet">
   <link href="assets/css/hire.css" rel="stylesheet">
+  <link href="assets/css/featured.css" rel="stylesheet">
 </head>
 
 <body>
@@ -288,6 +289,28 @@
     <section id="portfolio" class="portfolio section-bg">
       <div class="container">
         <div class="section-title"><h2>作品集</h2><p>已完成專案</p></div>
+        <article class="ev-feature" id="featured-ev-lift" data-aos="fade-up">
+          <span class="ev-feature-tag">精選專案 &middot; AIYO</span>
+          <h3>無人駕駛電動車升降機停車</h3>
+          <p class="ev-feature-lede">為未來住宅建築提出的前瞻停車設計。</p>
+          <div class="ev-feature-media">
+            <figure>
+              <video muted loop playsinline preload="none" width="1280" height="720"
+                poster="assets/video/aiyo-ev-lift-ground.jpg" data-src="assets/video/aiyo-ev-lift-ground.mp4"
+                >動畫：自動駕駛電動車沿車道駛入並由車用升降機下降</video>
+              <figcaption>地面層：電動車直線駛入，在等候區暫停後進入車用升降機。</figcaption>
+            </figure>
+            <figure>
+              <video muted loop playsinline preload="none" width="960" height="540"
+                poster="assets/video/aiyo-ev-lift-b1.jpg" data-src="assets/video/aiyo-ev-lift-b1.mp4"
+                >動畫：地下室俯視平面，電動車由升降機自行駛入車位</video>
+              <figcaption>地下一層：電動車離開升降機，自行駛入指定車位。</figcaption>
+            </figure>
+          </div>
+          <p class="ev-feature-caption">電動車自行完成停車：從街道直線駛入，由車用升降機降至地下室，再自行駛入指定車位。全程不需坡道，地面層與地下室不必再為坡道動線讓出空間。此設計針對雪梨一處面寬 17&nbsp;公尺的都市填充基地，以 AIYO 建立的點雲基地模型與互動式 3D 檢視器完成。</p>
+          <a class="hero-btn" href="https://github.com/jason660519/AIYO" target="_blank" rel="noopener"><i class="bx bxl-github"></i> 在 GitHub 查看 AIYO</a>
+        </article>
+
         <div class="row" data-aos="fade-up">
           <div class="col-lg-12 d-flex justify-content-center">
             <ul id="portfolio-flters">
@@ -554,6 +577,7 @@
   <script src="js/theme-switcher.js" defer></script>
   <script src="test/theme-test-suite.js" defer></script>
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/featured-video.js" defer></script>
 
   <script>
     document.getElementById('contactForm').addEventListener('submit', async function(e) {
