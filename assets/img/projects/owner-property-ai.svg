@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <!-- Dashboard mockup -->
+  <rect x="44" y="42" width="552" height="276" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="44" y="42" width="552" height="44" rx="12" fill="#1e293b"/>
+  <rect x="44" y="70" width="552" height="16" fill="#1e293b"/>
+  <text x="70" y="69" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">Owner Property AI</text>
+  <rect x="478" y="53" width="96" height="22" rx="11" fill="#0ea5e9"/>
+  <text x="526" y="68" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Next.js PWA</text>
+  <!-- KPI row -->
+  <rect x="68" y="106" width="156" height="68" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="84" y="128" fill="#64748b" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10" font-weight="600">PORTFOLIO YIELD</text>
+  <rect x="84" y="140" width="74" height="14" rx="4" fill="#0ea5e9" fill-opacity="0.25"/>
+  <rect x="84" y="140" width="46" height="14" rx="4" fill="#0ea5e9"/>
+  <rect x="242" y="106" width="156" height="68" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="258" y="128" fill="#64748b" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10" font-weight="600">LEASE STATUS</text>
+  <rect x="258" y="140" width="88" height="14" rx="4" fill="#10b981" fill-opacity="0.25"/>
+  <rect x="258" y="140" width="66" height="14" rx="4" fill="#10b981"/>
+  <rect x="416" y="106" width="156" height="68" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="432" y="128" fill="#64748b" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10" font-weight="600">AI ALERTS</text>
+  <rect x="432" y="140" width="62" height="14" rx="4" fill="#f59e0b" fill-opacity="0.25"/>
+  <rect x="432" y="140" width="38" height="14" rx="4" fill="#f59e0b"/>
+  <!-- Property rows -->
+  <rect x="68" y="192" width="504" height="106" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="84" y="210" width="472" height="22" rx="4" fill="#f1f5f9"/>
+  <rect x="84" y="240" width="472" height="18" rx="4" fill="#f8fafc"/>
+  <rect x="84" y="266" width="472" height="18" rx="4" fill="#f8fafc"/>
+  <rect x="96" y="217" width="110" height="8" rx="4" fill="#94a3b8"/>
+  <rect x="240" y="217" width="76" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="466" y="215" width="74" height="12" rx="6" fill="#dcfce7"/>
+</svg>

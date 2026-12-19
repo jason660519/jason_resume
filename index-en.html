@@ -52,6 +52,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Rajdhani:wght@600&display=swap" rel="stylesheet">
   <link href="assets/css/hire.css" rel="stylesheet">
   <link href="assets/css/featured.css" rel="stylesheet">
+  <link href="assets/css/projects.css" rel="stylesheet">
 </head>
 
 <body>
@@ -61,7 +62,7 @@
     <div class="d-flex flex-column">
       <div class="profile">
         <img src="assets/img/profile-img.jpg" alt="Portrait of Yifan (Jason) Yu" class="img-fluid rounded-circle">
-        <h1 class="text-light"><a href="index-en.html">Jason, Yifan</a></h1>
+        <h1 class="text-light"><a href="index-en.html">Yifan (Jason) Yu</a></h1>
         <div class="social-links mt-3 text-center">
           <a href="https://www.facebook.com/profile.php?id=1061788626" target="_blank" rel="noopener" class="facebook" aria-label="Facebook"><i class="bx bxl-facebook"></i></a>
           <a href="https://www.linkedin.com/in/yifan-yu-3162902ab/" target="_blank" rel="noopener" class="linkedin" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
@@ -393,56 +394,116 @@
         </div>
         <div class="row portfolio-container" data-aos="fade-up" data-aos-delay="100">
           <div class="col-lg-4 col-md-6 portfolio-item filter-ai">
-            <div class="portfolio-wrap">
-              <div class="ai-project-tile"><i class="bi bi-github"></i><span class="proj-name">AIYO</span><span class="proj-desc">AU Property Feasibility &amp; 3D Site Modelling</span></div>
-              <div class="portfolio-links single"><a href="https://github.com/jason660519/AIYO" target="_blank" rel="noopener" title="View on GitHub" aria-label="View on GitHub"><i class="bx bxl-github"></i></a></div>
-            </div>
+            <article class="gh-card">
+              <a class="gh-card-media" href="https://github.com/jason660519/AIYO" target="_blank" rel="noopener" aria-label="AIYO">
+                <img src="assets/video/aiyo-ev-lift-ground.jpg" alt="AIYO preview" loading="lazy" decoding="async">
+                <span class="gh-card-badge">Featured · 3D</span>
+              </a>
+              <div class="gh-card-body">
+                <h4 class="gh-card-title"><a href="https://github.com/jason660519/AIYO" target="_blank" rel="noopener">AIYO</a></h4>
+                <p class="gh-card-desc">AU property development feasibility toolchain with point-cloud site models, CAD generation and an interactive 3D viewer.</p>
+                <div class="gh-card-tags"><span class="gh-tag">Python</span><span class="gh-tag">3D</span><span class="gh-tag">Point Cloud</span><span class="gh-tag">CAD</span></div>
+                <div class="gh-card-footer">
+                  <a class="gh-card-link" href="https://github.com/jason660519/AIYO" target="_blank" rel="noopener"><i class="bx bxl-github"></i> View on GitHub</a>
+                </div>
+              </div>
+            </article>
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-ai">
-            <div class="portfolio-wrap">
-              <div class="ai-project-tile"><i class="bi bi-github"></i><span class="proj-name">Hivewire Agent Swarm</span><span class="proj-desc">Provider-Agnostic Agent Harness</span></div>
-              <div class="portfolio-links single"><a href="https://github.com/jason660519/Hivewire-Agent-Swarm-Harness" target="_blank" rel="noopener" title="View on GitHub" aria-label="View on GitHub"><i class="bx bxl-github"></i></a></div>
-            </div>
+            <article class="gh-card">
+              <a class="gh-card-media" href="https://github.com/jason660519/Hivewire-Agent-Swarm-Harness" target="_blank" rel="noopener" aria-label="Hivewire Agent Swarm">
+                <img src="assets/img/projects/hivewire.svg" alt="Hivewire Agent Swarm preview" loading="lazy" decoding="async">
+                <span class="gh-card-badge">Multi-Agent</span>
+              </a>
+              <div class="gh-card-body">
+                <h4 class="gh-card-title"><a href="https://github.com/jason660519/Hivewire-Agent-Swarm-Harness" target="_blank" rel="noopener">Hivewire Agent Swarm</a></h4>
+                <p class="gh-card-desc">Provider-agnostic orchestration harness decoupling runtime from UI via AG-UI protocol, event-sourced fork/replay and LiteLLM routing.</p>
+                <div class="gh-card-tags"><span class="gh-tag">Python</span><span class="gh-tag">AG-UI</span><span class="gh-tag">LiteLLM</span><span class="gh-tag">SSE</span></div>
+                <div class="gh-card-footer">
+                  <a class="gh-card-link" href="https://github.com/jason660519/Hivewire-Agent-Swarm-Harness" target="_blank" rel="noopener"><i class="bx bxl-github"></i> View on GitHub</a>
+                </div>
+              </div>
+            </article>
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-ai">
-            <div class="portfolio-wrap">
-              <div class="ai-project-tile"><i class="bi bi-github"></i><span class="proj-name">Project Manager</span><span class="proj-desc">AI-Powered Orchestration (Tauri)</span></div>
-              <div class="portfolio-links single"><a href="https://github.com/jason660519/Project-Manager" target="_blank" rel="noopener" title="View on GitHub" aria-label="View on GitHub"><i class="bx bxl-github"></i></a></div>
-            </div>
+            <article class="gh-card">
+              <a class="gh-card-media" href="https://github.com/jason660519/Project-Manager" target="_blank" rel="noopener" aria-label="Project Manager">
+                <img src="assets/img/projects/project-manager.svg" alt="Project Manager preview" loading="lazy" decoding="async">
+                <span class="gh-card-badge">Desktop AI</span>
+              </a>
+              <div class="gh-card-body">
+                <h4 class="gh-card-title"><a href="https://github.com/jason660519/Project-Manager" target="_blank" rel="noopener">Project Manager</a></h4>
+                <p class="gh-card-desc">Context-aware engineering dashboard normalizing unstructured specs and dispatching tasks to local IDEs and AI agents.</p>
+                <div class="gh-card-tags"><span class="gh-tag">Tauri</span><span class="gh-tag">Rust</span><span class="gh-tag">React</span><span class="gh-tag">LLM</span></div>
+                <div class="gh-card-footer">
+                  <a class="gh-card-link" href="https://github.com/jason660519/Project-Manager" target="_blank" rel="noopener"><i class="bx bxl-github"></i> View on GitHub</a>
+                </div>
+              </div>
+            </article>
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-ai">
-            <div class="portfolio-wrap">
-              <div class="ai-project-tile"><i class="bi bi-github"></i><span class="proj-name">Car &amp; Robotic Arm</span><span class="proj-desc">Computer Vision Robotics (RPi5 + IMX500)</span></div>
-              <div class="portfolio-links single"><a href="https://github.com/jason660519/Car-and-Robotic-Arm" target="_blank" rel="noopener" title="View on GitHub" aria-label="View on GitHub"><i class="bx bxl-github"></i></a></div>
-            </div>
+            <article class="gh-card">
+              <a class="gh-card-media" href="https://github.com/jason660519/Car-and-Robotic-Arm" target="_blank" rel="noopener" aria-label="Car & Robotic Arm">
+                <img src="assets/img/projects/car-robotic-arm.svg" alt="Car & Robotic Arm preview" loading="lazy" decoding="async">
+                <span class="gh-card-badge">CV Robotics</span>
+              </a>
+              <div class="gh-card-body">
+                <h4 class="gh-card-title"><a href="https://github.com/jason660519/Car-and-Robotic-Arm" target="_blank" rel="noopener">Car & Robotic Arm</a></h4>
+                <p class="gh-card-desc">Autonomous navigation and manipulation on Raspberry Pi 5 using IMX500 camera calibration, undistortion and pose estimation.</p>
+                <div class="gh-card-tags"><span class="gh-tag">RPi 5</span><span class="gh-tag">IMX500</span><span class="gh-tag">YOLO</span><span class="gh-tag">PyTorch</span></div>
+                <div class="gh-card-footer">
+                  <a class="gh-card-link" href="https://github.com/jason660519/Car-and-Robotic-Arm" target="_blank" rel="noopener"><i class="bx bxl-github"></i> View on GitHub</a>
+                </div>
+              </div>
+            </article>
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-ai">
-            <div class="portfolio-wrap">
-              <div class="ai-project-tile"><i class="bi bi-github"></i><span class="proj-name">Owner Property AI SPA</span><span class="proj-desc">AI Property Management (Next.js)</span></div>
-              <div class="portfolio-links single"><a href="https://github.com/jason660519/Owner-Property-Management-AI-SPA" target="_blank" rel="noopener" title="View on GitHub" aria-label="View on GitHub"><i class="bx bxl-github"></i></a></div>
-            </div>
+            <article class="gh-card">
+              <a class="gh-card-media" href="https://github.com/jason660519/Owner-Property-Management-AI-SPA" target="_blank" rel="noopener" aria-label="Owner Property AI SPA">
+                <img src="assets/img/projects/owner-property-ai.svg" alt="Owner Property AI SPA preview" loading="lazy" decoding="async">
+                <span class="gh-card-badge">Full-Stack</span>
+              </a>
+              <div class="gh-card-body">
+                <h4 class="gh-card-title"><a href="https://github.com/jason660519/Owner-Property-Management-AI-SPA" target="_blank" rel="noopener">Owner Property AI SPA</a></h4>
+                <p class="gh-card-desc">AI-assisted property management web app and PWA for owner reporting, lease workflows and portfolio visibility.</p>
+                <div class="gh-card-tags"><span class="gh-tag">Next.js</span><span class="gh-tag">TypeScript</span><span class="gh-tag">Supabase</span><span class="gh-tag">PWA</span></div>
+                <div class="gh-card-footer">
+                  <a class="gh-card-link" href="https://github.com/jason660519/Owner-Property-Management-AI-SPA" target="_blank" rel="noopener"><i class="bx bxl-github"></i> View on GitHub</a>
+                </div>
+              </div>
+            </article>
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-ai">
-            <div class="portfolio-wrap">
-              <div class="ai-project-tile"><i class="bi bi-lock"></i><span class="proj-name">SayDo</span><span class="proj-desc">Voice-to-Action Desktop (Tauri 2 + Rust)</span><a href="#contact" class="proj-private scrollto">Private repo &mdash; contact me for a walkthrough</a></div>
-            </div>
+            <article class="gh-card">
+              <a class="gh-card-media" href="https://github.com/jason660519/Realestate_Management_Apps" target="_blank" rel="noopener" aria-label="Realestate Management Apps">
+                <img src="assets/img/projects/realestate-apps.svg" alt="Realestate Management Apps preview" loading="lazy" decoding="async">
+                <span class="gh-card-badge">Desktop</span>
+              </a>
+              <div class="gh-card-body">
+                <h4 class="gh-card-title"><a href="https://github.com/jason660519/Realestate_Management_Apps" target="_blank" rel="noopener">Realestate Management Apps</a></h4>
+                <p class="gh-card-desc">Cross-platform property management rebuild delivering native performance and local-first workflows in Rust and Tauri.</p>
+                <div class="gh-card-tags"><span class="gh-tag">Rust</span><span class="gh-tag">Tauri</span><span class="gh-tag">TypeScript</span></div>
+                <div class="gh-card-footer">
+                  <a class="gh-card-link" href="https://github.com/jason660519/Realestate_Management_Apps" target="_blank" rel="noopener"><i class="bx bxl-github"></i> View on GitHub</a>
+                </div>
+              </div>
+            </article>
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-ai">
-            <div class="portfolio-wrap">
-              <div class="ai-project-tile"><i class="bi bi-lock"></i><span class="proj-name">PocketPals</span><span class="proj-desc">Student Wellbeing Companion (Expo)</span><a href="#contact" class="proj-private scrollto">Private repo &mdash; contact me for a walkthrough</a></div>
-            </div>
-          </div>
-          <div class="col-lg-4 col-md-6 portfolio-item filter-ai">
-            <div class="portfolio-wrap">
-              <div class="ai-project-tile"><i class="bi bi-github"></i><span class="proj-name">Realestate Management Apps</span><span class="proj-desc">Property Management (Rust + Tauri)</span></div>
-              <div class="portfolio-links single"><a href="https://github.com/jason660519/Realestate_Management_Apps" target="_blank" rel="noopener" title="View on GitHub" aria-label="View on GitHub"><i class="bx bxl-github"></i></a></div>
-            </div>
-          </div>
-          <div class="col-lg-4 col-md-6 portfolio-item filter-ai">
-            <div class="portfolio-wrap">
-              <div class="ai-project-tile"><i class="bi bi-github"></i><span class="proj-name">Proxy-Crawler-System</span><span class="proj-desc">Observable Crawler + Proxy Pool (FastAPI)</span></div>
-              <div class="portfolio-links single"><a href="https://github.com/jason660519/Proxy-Crawler-System" target="_blank" rel="noopener" title="View on GitHub" aria-label="View on GitHub"><i class="bx bxl-github"></i></a></div>
-            </div>
+            <article class="gh-card">
+              <a class="gh-card-media" href="https://github.com/jason660519/Proxy-Crawler-System" target="_blank" rel="noopener" aria-label="Proxy-Crawler-System">
+                <img src="assets/img/projects/proxy-crawler.svg" alt="Proxy-Crawler-System preview" loading="lazy" decoding="async">
+                <span class="gh-card-badge">Data Infra</span>
+              </a>
+              <div class="gh-card-body">
+                <h4 class="gh-card-title"><a href="https://github.com/jason660519/Proxy-Crawler-System" target="_blank" rel="noopener">Proxy-Crawler-System</a></h4>
+                <p class="gh-card-desc">Observable FastAPI platform combining modular crawlers, rotating proxy pools, HTML-to-Markdown conversion and live metrics.</p>
+                <div class="gh-card-tags"><span class="gh-tag">FastAPI</span><span class="gh-tag">Python</span><span class="gh-tag">ETL</span><span class="gh-tag">Metrics</span></div>
+                <div class="gh-card-footer">
+                  <a class="gh-card-link" href="https://github.com/jason660519/Proxy-Crawler-System" target="_blank" rel="noopener"><i class="bx bxl-github"></i> View on GitHub</a>
+                </div>
+              </div>
+            </article>
           </div>
 
           <div class="col-lg-4 col-md-6 portfolio-item filter-web">
@@ -548,6 +609,31 @@
             </div>
           </div>
         </div>
+
+        <div class="private-projects" data-aos="fade-up">
+          <div class="private-projects-header">
+            <h4>Private & Commercial Projects</h4>
+            <span>Source available for live walkthrough on request</span>
+          </div>
+          <div class="private-projects-grid">
+            <div class="private-project-row">
+              <div class="private-project-icon"><i class="bi bi-lock-fill"></i></div>
+              <div class="private-project-info">
+                <strong>SayDo</strong>
+                <p>Tauri 2 + Rust + React local-first voice-to-action desktop pipeline (recording, transcription, plugin registry, session archive).</p>
+                <a href="#contact" class="private-project-link scrollto">Request walkthrough →</a>
+              </div>
+            </div>
+            <div class="private-project-row">
+              <div class="private-project-icon"><i class="bi bi-lock-fill"></i></div>
+              <div class="private-project-info">
+                <strong>PocketPals</strong>
+                <p>Expo + React Native student wellbeing companion app with a Next.js and Supabase admin dashboard.</p>
+                <a href="#contact" class="private-project-link scrollto">Request walkthrough →</a>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -646,7 +732,6 @@
   <script src="assets/vendor/typed.js/typed.min.js"></script>
   <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
   <script src="js/theme-switcher.js" defer></script>
-  <script src="test/theme-test-suite.js" defer></script>
   <script src="assets/js/main.js"></script>
   <script src="assets/js/featured-video.js" defer></script>
 
@@ -709,12 +794,6 @@
     .loading { background-color: #e3f2fd; border: 1px solid #149ddd; }
     .error-message { background-color: #f8d7da; border: 1px solid #dc3545; }
     .sent-message { background-color: #d4edda; border: 1px solid #28a745; }
-    .ai-project-tile { aspect-ratio: 4/3; background: linear-gradient(135deg,#0d1b2a,#1f5297); color:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:20px; }
-    .ai-project-tile i { font-size:42px; margin-bottom:10px; }
-    .ai-project-tile .proj-name { font-weight:700; font-size:16px; margin-bottom:4px; }
-    .ai-project-tile .proj-desc { font-size:13px; opacity:.85; }
-    .ai-project-tile .proj-private { margin-top:8px; font-size:12px; color:#fff; text-decoration:underline; }
-    .portfolio-links.single a { width:100%; }
     .skills .skill-list { list-style:none; padding-left:0; margin:0; }
     .skills .skill-list li { margin-bottom:10px; line-height:1.5; }
   </style>

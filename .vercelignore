@@ -3,8 +3,15 @@ build
 dist
 .git
 .trae
+.claude
+.vscode
 .log
 .figma
+OmniRoute
+iPortfolio
+test
+docs
+*.md
 assets/img/portfolio/_MG_*.CR2
 assets/img/portfolio/12 Henley*
 assets/img/portfolio/12 Henley-Revit*

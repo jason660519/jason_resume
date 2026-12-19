@@ -52,6 +52,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Rajdhani:wght@600&display=swap" rel="stylesheet">
   <link href="assets/css/hire.css" rel="stylesheet">
   <link href="assets/css/featured.css" rel="stylesheet">
+  <link href="assets/css/projects.css" rel="stylesheet">
 </head>
 
 <body>
@@ -61,7 +62,7 @@
     <div class="d-flex flex-column">
       <div class="profile">
         <img src="assets/img/profile-img.jpg" alt="余易帆 Yifan (Jason) Yu 個人照" class="img-fluid rounded-circle">
-        <h1 class="text-light"><a href="index-zh.html">Jason, Yifan</a></h1>
+        <h1 class="text-light"><a href="index-zh.html">Yifan (Jason) Yu</a></h1>
         <div class="social-links mt-3 text-center">
           <a href="https://www.facebook.com/profile.php?id=1061788626" target="_blank" rel="noopener" class="facebook" aria-label="Facebook"><i class="bx bxl-facebook"></i></a>
           <a href="https://www.linkedin.com/in/yifan-yu-3162902ab/" target="_blank" rel="noopener" class="linkedin" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
@@ -325,56 +326,116 @@
         </div>
         <div class="row portfolio-container" data-aos="fade-up" data-aos-delay="100">
           <div class="col-lg-4 col-md-6 portfolio-item filter-ai">
-            <div class="portfolio-wrap">
-              <div class="ai-project-tile"><i class="bi bi-github"></i><span class="proj-name">AIYO</span><span class="proj-desc">澳洲開發可行性與 3D 基地建模</span></div>
-              <div class="portfolio-links single"><a href="https://github.com/jason660519/AIYO" target="_blank" rel="noopener" title="View on GitHub" aria-label="View on GitHub"><i class="bx bxl-github"></i></a></div>
-            </div>
+            <article class="gh-card">
+              <a class="gh-card-media" href="https://github.com/jason660519/AIYO" target="_blank" rel="noopener" aria-label="AIYO">
+                <img src="assets/video/aiyo-ev-lift-ground.jpg" alt="AIYO preview" loading="lazy" decoding="async">
+                <span class="gh-card-badge">精選 · 3D</span>
+              </a>
+              <div class="gh-card-body">
+                <h4 class="gh-card-title"><a href="https://github.com/jason660519/AIYO" target="_blank" rel="noopener">AIYO</a></h4>
+                <p class="gh-card-desc">澳洲房地產開發可行性評估工具鏈，整合點雲基地模型、CAD 圖面生成與互動式 3D 檢視器。</p>
+                <div class="gh-card-tags"><span class="gh-tag">Python</span><span class="gh-tag">3D</span><span class="gh-tag">點雲</span><span class="gh-tag">CAD</span></div>
+                <div class="gh-card-footer">
+                  <a class="gh-card-link" href="https://github.com/jason660519/AIYO" target="_blank" rel="noopener"><i class="bx bxl-github"></i> 查看 GitHub</a>
+                </div>
+              </div>
+            </article>
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-ai">
-            <div class="portfolio-wrap">
-              <div class="ai-project-tile"><i class="bi bi-github"></i><span class="proj-name">Hivewire 代理集群框架</span><span class="proj-desc">Provider-Agnostic 代理框架</span></div>
-              <div class="portfolio-links single"><a href="https://github.com/jason660519/Hivewire-Agent-Swarm-Harness" target="_blank" rel="noopener" title="View on GitHub" aria-label="View on GitHub"><i class="bx bxl-github"></i></a></div>
-            </div>
+            <article class="gh-card">
+              <a class="gh-card-media" href="https://github.com/jason660519/Hivewire-Agent-Swarm-Harness" target="_blank" rel="noopener" aria-label="Hivewire 代理集群框架">
+                <img src="assets/img/projects/hivewire.svg" alt="Hivewire 代理集群框架 preview" loading="lazy" decoding="async">
+                <span class="gh-card-badge">多代理系統</span>
+              </a>
+              <div class="gh-card-body">
+                <h4 class="gh-card-title"><a href="https://github.com/jason660519/Hivewire-Agent-Swarm-Harness" target="_blank" rel="noopener">Hivewire 代理集群框架</a></h4>
+                <p class="gh-card-desc">透過 AG-UI 協定與 UI 解耦的跨模型多代理框架，支援事件溯源 fork/replay 與 LiteLLM 動態路由。</p>
+                <div class="gh-card-tags"><span class="gh-tag">Python</span><span class="gh-tag">AG-UI</span><span class="gh-tag">LiteLLM</span><span class="gh-tag">SSE</span></div>
+                <div class="gh-card-footer">
+                  <a class="gh-card-link" href="https://github.com/jason660519/Hivewire-Agent-Swarm-Harness" target="_blank" rel="noopener"><i class="bx bxl-github"></i> 查看 GitHub</a>
+                </div>
+              </div>
+            </article>
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-ai">
-            <div class="portfolio-wrap">
-              <div class="ai-project-tile"><i class="bi bi-github"></i><span class="proj-name">Project Manager</span><span class="proj-desc">AI 驅動專案協調（Tauri）</span></div>
-              <div class="portfolio-links single"><a href="https://github.com/jason660519/Project-Manager" target="_blank" rel="noopener" title="View on GitHub" aria-label="View on GitHub"><i class="bx bxl-github"></i></a></div>
-            </div>
+            <article class="gh-card">
+              <a class="gh-card-media" href="https://github.com/jason660519/Project-Manager" target="_blank" rel="noopener" aria-label="Project Manager">
+                <img src="assets/img/projects/project-manager.svg" alt="Project Manager preview" loading="lazy" decoding="async">
+                <span class="gh-card-badge">桌面 AI</span>
+              </a>
+              <div class="gh-card-body">
+                <h4 class="gh-card-title"><a href="https://github.com/jason660519/Project-Manager" target="_blank" rel="noopener">Project Manager</a></h4>
+                <p class="gh-card-desc">情境感知工程儀表板，將非結構化規格標準化並透過 Tauri 分派任務至本地 IDE 與 AI agents。</p>
+                <div class="gh-card-tags"><span class="gh-tag">Tauri</span><span class="gh-tag">Rust</span><span class="gh-tag">React</span><span class="gh-tag">LLM</span></div>
+                <div class="gh-card-footer">
+                  <a class="gh-card-link" href="https://github.com/jason660519/Project-Manager" target="_blank" rel="noopener"><i class="bx bxl-github"></i> 查看 GitHub</a>
+                </div>
+              </div>
+            </article>
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-ai">
-            <div class="portfolio-wrap">
-              <div class="ai-project-tile"><i class="bi bi-github"></i><span class="proj-name">智慧車與機械手臂</span><span class="proj-desc">電腦視覺機器人（RPi5 + IMX500）</span></div>
-              <div class="portfolio-links single"><a href="https://github.com/jason660519/Car-and-Robotic-Arm" target="_blank" rel="noopener" title="View on GitHub" aria-label="View on GitHub"><i class="bx bxl-github"></i></a></div>
-            </div>
+            <article class="gh-card">
+              <a class="gh-card-media" href="https://github.com/jason660519/Car-and-Robotic-Arm" target="_blank" rel="noopener" aria-label="智慧車與機械手臂">
+                <img src="assets/img/projects/car-robotic-arm.svg" alt="智慧車與機械手臂 preview" loading="lazy" decoding="async">
+                <span class="gh-card-badge">電腦視覺</span>
+              </a>
+              <div class="gh-card-body">
+                <h4 class="gh-card-title"><a href="https://github.com/jason660519/Car-and-Robotic-Arm" target="_blank" rel="noopener">智慧車與機械手臂</a></h4>
+                <p class="gh-card-desc">Raspberry Pi 5 視覺機器人：IMX500 相機校正、去畸變與姿態估計，支援自主導航。</p>
+                <div class="gh-card-tags"><span class="gh-tag">RPi 5</span><span class="gh-tag">IMX500</span><span class="gh-tag">YOLO</span><span class="gh-tag">PyTorch</span></div>
+                <div class="gh-card-footer">
+                  <a class="gh-card-link" href="https://github.com/jason660519/Car-and-Robotic-Arm" target="_blank" rel="noopener"><i class="bx bxl-github"></i> 查看 GitHub</a>
+                </div>
+              </div>
+            </article>
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-ai">
-            <div class="portfolio-wrap">
-              <div class="ai-project-tile"><i class="bi bi-github"></i><span class="proj-name">Owner Property AI SPA</span><span class="proj-desc">AI 物業管理（Next.js）</span></div>
-              <div class="portfolio-links single"><a href="https://github.com/jason660519/Owner-Property-Management-AI-SPA" target="_blank" rel="noopener" title="View on GitHub" aria-label="View on GitHub"><i class="bx bxl-github"></i></a></div>
-            </div>
+            <article class="gh-card">
+              <a class="gh-card-media" href="https://github.com/jason660519/Owner-Property-Management-AI-SPA" target="_blank" rel="noopener" aria-label="Owner Property AI SPA">
+                <img src="assets/img/projects/owner-property-ai.svg" alt="Owner Property AI SPA preview" loading="lazy" decoding="async">
+                <span class="gh-card-badge">全端 AI</span>
+              </a>
+              <div class="gh-card-body">
+                <h4 class="gh-card-title"><a href="https://github.com/jason660519/Owner-Property-Management-AI-SPA" target="_blank" rel="noopener">Owner Property AI SPA</a></h4>
+                <p class="gh-card-desc">AI 輔助物業管理 PWA，提供屋主報表、租約流程管理與資產組合即時概覽。</p>
+                <div class="gh-card-tags"><span class="gh-tag">Next.js</span><span class="gh-tag">TypeScript</span><span class="gh-tag">Supabase</span><span class="gh-tag">PWA</span></div>
+                <div class="gh-card-footer">
+                  <a class="gh-card-link" href="https://github.com/jason660519/Owner-Property-Management-AI-SPA" target="_blank" rel="noopener"><i class="bx bxl-github"></i> 查看 GitHub</a>
+                </div>
+              </div>
+            </article>
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-ai">
-            <div class="portfolio-wrap">
-              <div class="ai-project-tile"><i class="bi bi-lock"></i><span class="proj-name">SayDo</span><span class="proj-desc">語音轉動作桌面應用（Tauri 2 + Rust）</span><a href="#contact" class="proj-private scrollto">私有 repo &mdash; 歡迎聯絡我安排 walkthrough</a></div>
-            </div>
+            <article class="gh-card">
+              <a class="gh-card-media" href="https://github.com/jason660519/Realestate_Management_Apps" target="_blank" rel="noopener" aria-label="Realestate Management Apps">
+                <img src="assets/img/projects/realestate-apps.svg" alt="Realestate Management Apps preview" loading="lazy" decoding="async">
+                <span class="gh-card-badge">桌面應用</span>
+              </a>
+              <div class="gh-card-body">
+                <h4 class="gh-card-title"><a href="https://github.com/jason660519/Realestate_Management_Apps" target="_blank" rel="noopener">Realestate Management Apps</a></h4>
+                <p class="gh-card-desc">以 Rust + Tauri 重構的跨平台物業管理桌面應用，提供原生效能與本地優先工作流。</p>
+                <div class="gh-card-tags"><span class="gh-tag">Rust</span><span class="gh-tag">Tauri</span><span class="gh-tag">TypeScript</span></div>
+                <div class="gh-card-footer">
+                  <a class="gh-card-link" href="https://github.com/jason660519/Realestate_Management_Apps" target="_blank" rel="noopener"><i class="bx bxl-github"></i> 查看 GitHub</a>
+                </div>
+              </div>
+            </article>
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-ai">
-            <div class="portfolio-wrap">
-              <div class="ai-project-tile"><i class="bi bi-lock"></i><span class="proj-name">PocketPals</span><span class="proj-desc">學生身心健康夥伴（Expo）</span><a href="#contact" class="proj-private scrollto">私有 repo &mdash; 歡迎聯絡我安排 walkthrough</a></div>
-            </div>
-          </div>
-          <div class="col-lg-4 col-md-6 portfolio-item filter-ai">
-            <div class="portfolio-wrap">
-              <div class="ai-project-tile"><i class="bi bi-github"></i><span class="proj-name">Realestate Management Apps</span><span class="proj-desc">物業管理（Rust + Tauri）</span></div>
-              <div class="portfolio-links single"><a href="https://github.com/jason660519/Realestate_Management_Apps" target="_blank" rel="noopener" title="View on GitHub" aria-label="View on GitHub"><i class="bx bxl-github"></i></a></div>
-            </div>
-          </div>
-          <div class="col-lg-4 col-md-6 portfolio-item filter-ai">
-            <div class="portfolio-wrap">
-              <div class="ai-project-tile"><i class="bi bi-github"></i><span class="proj-name">Proxy-Crawler-System</span><span class="proj-desc">可觀測爬蟲 + 代理池（FastAPI）</span></div>
-              <div class="portfolio-links single"><a href="https://github.com/jason660519/Proxy-Crawler-System" target="_blank" rel="noopener" title="View on GitHub" aria-label="View on GitHub"><i class="bx bxl-github"></i></a></div>
-            </div>
+            <article class="gh-card">
+              <a class="gh-card-media" href="https://github.com/jason660519/Proxy-Crawler-System" target="_blank" rel="noopener" aria-label="Proxy-Crawler-System">
+                <img src="assets/img/projects/proxy-crawler.svg" alt="Proxy-Crawler-System preview" loading="lazy" decoding="async">
+                <span class="gh-card-badge">資料工程</span>
+              </a>
+              <div class="gh-card-body">
+                <h4 class="gh-card-title"><a href="https://github.com/jason660519/Proxy-Crawler-System" target="_blank" rel="noopener">Proxy-Crawler-System</a></h4>
+                <p class="gh-card-desc">可觀測的 FastAPI 爬蟲平台，整合輪換代理池、HTML→Markdown 轉換與即時指標監控。</p>
+                <div class="gh-card-tags"><span class="gh-tag">FastAPI</span><span class="gh-tag">Python</span><span class="gh-tag">ETL</span><span class="gh-tag">Metrics</span></div>
+                <div class="gh-card-footer">
+                  <a class="gh-card-link" href="https://github.com/jason660519/Proxy-Crawler-System" target="_blank" rel="noopener"><i class="bx bxl-github"></i> 查看 GitHub</a>
+                </div>
+              </div>
+            </article>
           </div>
 
           <div class="col-lg-4 col-md-6 portfolio-item filter-web">
@@ -480,6 +541,31 @@
             </div>
           </div>
         </div>
+
+        <div class="private-projects" data-aos="fade-up">
+          <div class="private-projects-header">
+            <h4>私有與商業專案</h4>
+            <span>歡迎聯絡安排系統架構與程式碼導覽</span>
+          </div>
+          <div class="private-projects-grid">
+            <div class="private-project-row">
+              <div class="private-project-icon"><i class="bi bi-lock-fill"></i></div>
+              <div class="private-project-info">
+                <strong>SayDo</strong>
+                <p>Tauri 2 + Rust + React 本地優先語音轉動作桌面流程（錄音、轉錄、外掛註冊、工作階段封存）。</p>
+                <a href="#contact" class="private-project-link scrollto">預約導覽 →</a>
+              </div>
+            </div>
+            <div class="private-project-row">
+              <div class="private-project-icon"><i class="bi bi-lock-fill"></i></div>
+              <div class="private-project-info">
+                <strong>PocketPals</strong>
+                <p>Expo + React Native 學生身心健康夥伴 App，搭配 Next.js / Supabase 管理後台。</p>
+                <a href="#contact" class="private-project-link scrollto">預約導覽 →</a>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -575,7 +661,6 @@
   <script src="assets/vendor/typed.js/typed.min.js"></script>
   <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
   <script src="js/theme-switcher.js" defer></script>
-  <script src="test/theme-test-suite.js" defer></script>
   <script src="assets/js/main.js"></script>
   <script src="assets/js/featured-video.js" defer></script>
 
@@ -638,12 +723,6 @@
     .loading { background-color: #e3f2fd; border: 1px solid #149ddd; }
     .error-message { background-color: #f8d7da; border: 1px solid #dc3545; }
     .sent-message { background-color: #d4edda; border: 1px solid #28a745; }
-    .ai-project-tile { aspect-ratio: 4/3; background: linear-gradient(135deg,#0d1b2a,#1f5297); color:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:20px; }
-    .ai-project-tile i { font-size:42px; margin-bottom:10px; }
-    .ai-project-tile .proj-name { font-weight:700; font-size:16px; margin-bottom:4px; }
-    .ai-project-tile .proj-desc { font-size:13px; opacity:.85; }
-    .ai-project-tile .proj-private { margin-top:8px; font-size:12px; color:#fff; text-decoration:underline; }
-    .portfolio-links.single a { width:100%; }
     .skills .skill-list { list-style:none; padding-left:0; margin:0; }
     .skills .skill-list li { margin-bottom:10px; line-height:1.5; }
   </style>
