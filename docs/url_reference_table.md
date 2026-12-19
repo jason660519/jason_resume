@@ -4,7 +4,7 @@
 |----------------------------|------------------|---------|-------|
 | **Social & Contact** | | | |
 | Facebook | `https://www.facebook.com/profile.php?id=1061788626` | Header/Footer | Verified |
-| LinkedIn | `https://linkedin.com/in/yifan-yu-3162902ab/` | Header/Footer | Verified |
+| LinkedIn | `https://www.linkedin.com/in/yifan-yu-3162902ab/` | Header/Footer | Verified |
 | Line | `https://line.me/ti/p/gdG9RvXupT` | Header/Footer | Verified |
 | GitHub Profile | `https://github.com/jason660519` | About/Footer | Verified |
 | TED Translator | `https://www.ted.com/profiles/4949633/translator` | About/Resume | Updated from http to https |
