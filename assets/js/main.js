@@ -170,6 +170,24 @@
 
       let portfolioFilters = select('#portfolio-flters li', true);
 
+      let relayoutPortfolio = () => portfolioIsotope.layout();
+
+      // Lazy-loaded portfolio images can finish loading after Isotope's first
+      // layout, which leaves items overlapping until the grid is re-measured.
+      portfolioContainer.querySelectorAll('img').forEach(img => {
+        if (img.complete) return;
+        img.addEventListener('load', relayoutPortfolio, { once: true });
+        img.addEventListener('error', relayoutPortfolio, { once: true });
+      });
+
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(relayoutPortfolio);
+      }
+
+      portfolioIsotope.on('arrangeComplete', function() {
+        AOS.refresh()
+      });
+
       on('click', '#portfolio-flters li', function(e) {
         e.preventDefault();
         portfolioFilters.forEach(function(el) {
@@ -179,9 +197,6 @@
 
         portfolioIsotope.arrange({
           filter: this.getAttribute('data-filter')
-        });
-        portfolioIsotope.on('arrangeComplete', function() {
-          AOS.refresh()
         });
       }, true);
     }
