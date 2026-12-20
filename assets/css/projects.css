@@ -1,7 +1,50 @@
-/* Modern compact GitHub / AI project cards */
-.portfolio .portfolio-item.filter-ai {
-  display: flex;
+/* Unified portfolio grid: every tile shares the same frame */
+.portfolio .portfolio-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+  grid-auto-rows: 1fr;
+  gap: 24px;
+  margin: 0;
+  --bs-gutter-x: 0;
 }
+
+.portfolio .portfolio-container > .portfolio-item {
+  display: flex;
+  width: auto;
+  max-width: none;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.portfolio .portfolio-item.portfolio-hidden {
+  display: none;
+}
+
+.portfolio .portfolio-item .gh-card,
+.portfolio .portfolio-item .portfolio-wrap {
+  width: 100%;
+  height: 100%;
+}
+
+.portfolio .portfolio-item .portfolio-wrap {
+  min-height: 360px;
+  border-radius: 12px;
+  background: #0f172a;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+}
+
+.portfolio .portfolio-item .portfolio-wrap img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Modern compact GitHub / AI project cards */
 
 .gh-card {
   display: flex;
@@ -233,7 +276,8 @@
 
 /* Dark / futuristic theme readability adjustments */
 .theme-futuristic .gh-card,
-.theme-futuristic .private-project-row {
+.theme-futuristic .private-project-row,
+.theme-futuristic .portfolio-item .portfolio-wrap {
   background: #151526;
   border-color: rgba(0, 245, 255, 0.25);
 }
