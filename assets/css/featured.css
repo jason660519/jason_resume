@@ -86,3 +86,15 @@
 }
 
 .ev-feature #showcase { padding-top: 1rem; margin-bottom: 1rem; max-width: 85%; }
+
+.youtube-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  gap: 6px;
+  color: #09634e;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
