@@ -1,273 +1,62 @@
 <!DOCTYPE html>
-<html lang="en">
-
-<head>
-  <meta charset="utf-8">
-  <title>Jason Yifan Yu — Resume</title>
-  <style>
-    @page { size: A4; margin: 0; }
-    * { box-sizing: border-box; }
-    html, body { margin: 0; padding: 0; }
-    body {
-      font-family: "Helvetica Neue", Helvetica, Arial, "Segoe UI", sans-serif;
-      color: #1a1a1a;
-      font-size: 10.2pt;
-      line-height: 1.38;
-      -webkit-print-color-adjust: exact;
-      print-color-adjust: exact;
-    }
-    .page {
-      width: 210mm;
-      height: 297mm;
-      padding: 13mm 14mm;
-      page-break-after: always;
-      position: relative;
-      overflow: hidden;
-    }
-    .page:last-child { page-break-after: auto; }
-
-    a { color: #1a4b8c; text-decoration: none; }
-
-    /* Header */
-    header { border-bottom: 2.5px solid #1a4b8c; padding-bottom: 7px; margin-bottom: 11px; }
-    h1 { font-size: 23pt; margin: 0 0 1px 0; letter-spacing: .5px; color: #0f2f5c; }
-    .headline { font-size: 11pt; font-weight: 600; color: #1a4b8c; margin: 0 0 5px 0; }
-    .contact { font-size: 9pt; color: #333; }
-    .contact span { white-space: nowrap; }
-    .contact .sep { color: #aaa; padding: 0 4px; }
-
-    h2 {
-      font-size: 11pt;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      color: #0f2f5c;
-      margin: 13px 0 6px 0;
-      padding-bottom: 2px;
-      border-bottom: 1px solid #c9d4e2;
-    }
-    h2:first-of-type { margin-top: 4px; }
-
-    p { margin: 0 0 6px 0; }
-    ul { margin: 3px 0 6px 0; padding-left: 16px; }
-    li { margin-bottom: 3.5px; }
-
-    .skills-table { width: 100%; border-collapse: collapse; }
-    .skills-table td { vertical-align: top; padding: 2.5px 0; }
-    .skills-table td.label { width: 152px; font-weight: 700; color: #0f2f5c; padding-right: 10px; white-space: nowrap; }
-
-    .job { margin-bottom: 9px; }
-    .job-head { display: flex; justify-content: space-between; align-items: baseline; }
-    .job-title { font-weight: 700; font-size: 10.6pt; color: #111; }
-    .job-meta { font-size: 9pt; color: #555; white-space: nowrap; padding-left: 10px; }
-    .job-org { font-size: 9.3pt; font-style: italic; color: #444; margin: 0 0 3px 0; }
-
-    .proj { margin-bottom: 6px; }
-    .proj b { color: #111; }
-    .proj .stack { color: #666; font-size: 9pt; }
-
-    .two-col { display: flex; gap: 22px; }
-    .two-col > div { flex: 1; }
-
-    .cert-line { margin-bottom: 4px; }
-    .cert-line b { color: #0f2f5c; }
-
-    .compact li { margin-bottom: 2px; }
-    .tag { color: #555; }
-  </style>
-</head>
-
-<body>
-
-  <!-- ============ PAGE 1 ============ -->
-  <div class="page">
-    <header>
-      <h1>Jason Yifan Yu</h1>
-      <div class="headline">AI / ML Engineer &middot; Multi-Agent &amp; LLM Systems Architect</div>
-      <div class="contact">
-        <span>Sydney, NSW, Australia</span><span class="sep">|</span>
-        <span>+61 405 142 777</span><span class="sep">|</span>
-        <span><a href="mailto:a0405142777@gmail.com">a0405142777@gmail.com</a></span><span class="sep">|</span>
-        <span><a href="https://github.com/jason660519">github.com/jason660519</a></span><span class="sep">|</span>
-        <span><a href="https://www.linkedin.com/in/yifan-yu-3162902ab/">linkedin.com/in/yifan-yu-3162902ab</a></span>
-      </div>
-    </header>
-
-    <h2>Professional Summary</h2>
-    <p>AI/ML engineer and Google Cloud Professional Architect who designs and ships multi-agent AI systems end-to-end. Built a
-      provider-agnostic agent swarm harness (AG-UI wire-compatible) that routes across Anthropic, OpenAI, Gemini and local models
-      through a LiteLLM gateway, with an append-only event store enabling fork and replay. Comfortable across the stack &mdash;
-      agent / LLM orchestration, FastAPI backends, Next.js / React and Tauri (Rust) desktop apps, computer-vision robotics on a
-      Raspberry Pi 5, and multi-cloud infrastructure-as-code. Twelve shipped, versioned AI systems.</p>
-
-    <h2>Core Skills</h2>
-    <table class="skills-table">
-      <tr>
-        <td class="label">IDE / ADE Platforms</td>
-        <td>Painless switching across modern IDE / ADE platforms, full and lightweight builds &middot; T3 &middot; Orca &middot;
-          Pi &middot; Antigravity &middot; OpenAI Xcode &middot; TRAE IDE &middot; VSCode</td>
-      </tr>
-      <tr>
-        <td class="label">Backend &amp; APIs</td>
-        <td>Python &middot; FastAPI &middot; Pydantic &middot; uv &middot; REST &middot; SSE streaming &middot; JavaScript / TypeScript &middot; Node</td>
-      </tr>
-      <tr>
-        <td class="label">Hybrid Cloud</td>
-        <td>Familiar with hybrid cloud architecture (on-prem + public cloud)</td>
-      </tr>
-      <tr>
-        <td class="label">ML &amp; Computer Vision</td>
-        <td>PyTorch &middot; YOLO &middot; camera calibration &middot; pose estimation &middot; on-device inference (IMX500)</td>
-      </tr>
-      <tr>
-        <td class="label">Data</td>
-        <td>Web crawling &middot; rotating proxy pools &middot; HTML&rarr;Markdown &middot; ETL &middot; MySQL &middot; PostgreSQL &middot; MongoDB &middot; Supabase</td>
-      </tr>
-      <tr>
-        <td class="label">Cloud &amp; DevOps</td>
-        <td>GCP &middot; AWS &middot; Azure &middot; Terraform (IaC) &middot; Docker Compose &middot; Kubernetes &middot; GitHub Actions CI/CD</td>
-      </tr>
-    </table>
-
-    <h2>Certifications</h2>
-    <p class="cert-line"><b>Google Cloud Professional Cloud Architect</b> (No. 88174) &middot; <b>HashiCorp Terraform Associate</b> &middot;
-      <b>GitHub Actions</b> Certification &middot; <b>CCIM</b> Certified Commercial Investment Member (No. 14968) &middot;
-      Taiwan Stock &amp; Futures Exchange Salesperson Certificates</p>
-    <p class="cert-line tag">Google Cloud Skills Boost: 28 GCP courses, 51,650 league points &middot; TED Talk Translator</p>
-
-    <h2>Experience</h2>
-
-    <div class="job">
-      <div class="job-head">
-        <span class="job-title">AI Freelancer / AI Systems Engineer</span>
-        <span class="job-meta">2024 &ndash; Present</span>
-      </div>
-      <p>Design and ship multi-agent AI systems, LLM-integrated applications and automation platforms end-to-end, from architecture
-        to deployment.</p>
-      <ul>
-        <li><b>Hivewire &mdash; Agent Swarm Harness</b>: provider-agnostic agent swarm harness that decouples the agent runtime from the
-          UI through an observable, resumable, versioned protocol layer (AG-UI wire-compatible); append-only event store with fork
-          and replay; LiteLLM gateway routing across Anthropic, OpenAI, Gemini and local models. Operations console driven by live
-          egress data (500 requests, 238 exit IPs, 91% success). <span class="stack">Python, LiteLLM, AG-UI</span></li>
-        <li><b>Project Manager</b>: context-aware engineering dashboard that normalizes unstructured specs and dispatches work to
-          local IDEs and AI agents through a Tauri desktop shell. <span class="stack">Tauri, Python, LLM</span></li>
-        <li><b>Proxy-Crawler-System (JasonSpider)</b>: observable FastAPI platform combining a modular crawler, an intelligent
-          rotating proxy pool and HTML&rarr;Markdown conversion, with API service and metrics. <span class="stack">FastAPI, Python</span></li>
-        <li><b>SayDo</b>: Tauri 2 + Rust + React local-first voice-to-action desktop pipeline (recording, transcription, plugin
-          registry, session archive). <i><a href="https://jason-resume-brown.vercel.app/#contact">Private repo &mdash; contact me for a walkthrough</a></i> <span class="stack">Tauri 2, Rust, React</span></li>
-        <li><b>PocketPals</b>: Expo + React Native student wellbeing companion with a Next.js / Supabase admin dashboard. <i><a href="https://jason-resume-brown.vercel.app/#contact">Private repo &mdash; contact me for a walkthrough</a></i>
-          <span class="stack">Expo, Next.js, Supabase</span></li>
-        <li><b>Owner Property AI SPA &amp; Realestate Management Apps</b>: Next.js PWA plus a Rust + Tauri desktop rebuild for property
-          management. <span class="stack">Next.js, Rust, Tauri</span></li>
-        <li><b>Car &amp; Robotic Arm</b>: computer-vision robotics on Raspberry Pi 5 &mdash; IMX500 camera calibration, undistortion and
-          pose estimation for autonomous navigation. <span class="stack">Python, OpenCV</span></li>
-      </ul>
-    </div>
-
-    <div class="job">
-      <div class="job-head">
-        <span class="job-title">Structural Designer, Machine &amp; Robotics Operator</span>
-        <span class="job-meta">2022 &ndash; 2023</span>
-      </div>
-      <div class="job-org">Cullen Steel, Australia</div>
-      <p>3D steel structural design; machine and robotics coding and operation.</p>
-    </div>
-
-    <div class="job">
-      <div class="job-head">
-        <span class="job-title">Commercial Real Estate Consultant, Investor</span>
-        <span class="job-meta">2017 &ndash; 2021</span>
-      </div>
-      <div class="job-org">Vertical Studio</div>
-    </div>
-  </div>
-
-  <!-- ============ PAGE 2 ============ -->
-  <div class="page">
-    <h2>Experience (continued)</h2>
-
-    <div class="job">
-      <div class="job-head">
-        <span class="job-title">Marketing Specialist, Investor</span>
-        <span class="job-meta">2014 &ndash; 2017</span>
-      </div>
-      <div class="job-org">Sincere Real Estate, Australia</div>
-      <p>Real-estate marketing specialist and investor.</p>
-    </div>
-
-    <div class="job">
-      <div class="job-head">
-        <span class="job-title">Real Estate Agency Business Owner, Investor</span>
-        <span class="job-meta">2000 &ndash; 2014</span>
-      </div>
-      <div class="job-org">H&amp;B Realty &middot; ETWARM Realty &middot; ERA Realty &middot; SINYI Realty (Taiwan)</div>
-      <p>Founded and ran a real-estate brokerage; sales leadership, team building and investment.</p>
-    </div>
-
-    <div class="two-col">
-      <div>
-        <div class="job">
-          <div class="job-head">
-            <span class="job-title">QC Engineer</span>
-            <span class="job-meta">1999 &ndash; 2000</span>
-          </div>
-          <div class="job-org">CMC Magnetics</div>
-        </div>
-      </div>
-      <div>
-        <div class="job">
-          <div class="job-head">
-            <span class="job-title">Bio &amp; Chemistry Technology Specialist</span>
-            <span class="job-meta">1998 &ndash; 1999</span>
-          </div>
-          <div class="job-org">Cold Spring Biotech &mdash; preclinical molecular imaging</div>
-        </div>
-      </div>
-    </div>
-
-    <h2>Selected Projects</h2>
-    <div class="proj">
-      <b>Hivewire &mdash; Agent Swarm Harness</b> <span class="stack">&mdash; Python, LiteLLM, AG-UI wire protocol</span><br>
-      Provider-agnostic agent swarm harness: observable / resumable / versioned protocol layer decoupling agent runtime from UI;
-      append-only event store with fork &amp; replay; multi-provider routing (Anthropic, OpenAI, Gemini, local) via a LiteLLM gateway.
-    </div>
-    <div class="proj">
-      <b>Project Manager</b> <span class="stack">&mdash; Tauri, Python, LLM</span><br>
-      Cross-discipline engineering dashboard normalizing unstructured specs and dispatching work to local IDEs and AI agents.
-    </div>
-    <div class="proj">
-      <b>Proxy-Crawler-System (JasonSpider)</b> <span class="stack">&mdash; FastAPI, Python</span><br>
-      Observable crawling platform with a rotating proxy pool, HTML&rarr;Markdown conversion, API service and metrics.
-    </div>
-    <div class="proj">
-      <b>SayDo</b> <span class="stack">&mdash; Tauri 2, Rust, React</span><br>
-      Local-first voice-to-action desktop pipeline (recording, transcription, plugin registry, session archive).
-    </div>
-    <div class="proj">
-      <b>PocketPals</b> <span class="stack">&mdash; Expo, React Native, Next.js, Supabase</span><br>
-      Student wellbeing companion app with a Next.js / Supabase admin dashboard.
-    </div>
-    <div class="proj">
-      <b>Car &amp; Robotic Arm</b> <span class="stack">&mdash; Python, OpenCV, Raspberry Pi 5, IMX500</span><br>
-      Computer-vision robotics: camera calibration, undistortion and pose estimation for autonomous navigation.
-    </div>
-
-    <h2>Education</h2>
-    <div class="job">
-      <div class="job-head">
-        <span class="job-title">Diploma of Civil Engineering &amp; Structural Design</span>
-        <span class="job-meta">1992 &ndash; 1997</span>
-      </div>
-      <div class="job-org">National Taipei University of Technology, Taipei, Taiwan</div>
-    </div>
-
-    <h2>Links</h2>
-    <p class="compact">
-      GitHub: <a href="https://github.com/jason660519">github.com/jason660519</a> &nbsp;&middot;&nbsp;
-      Resume site: <a href="https://jason-resume-brown.vercel.app/">jason-resume-brown.vercel.app</a> &nbsp;&middot;&nbsp;
-      LinkedIn: <a href="https://www.linkedin.com/in/yifan-yu-3162902ab/">in/yifan-yu-3162902ab</a>
-    </p>
-  </div>
-
-</body>
-
-</html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Yifan (Jason) Yu — Resume</title>
+<style>@page{size:A4;margin:15mm}body{font-family:Helvetica,Arial,sans-serif;font-size:10.5pt;line-height:1.45;color:#1a1a1a;max-width:180mm;margin:0 auto}h1{font-size:22pt;margin-bottom:2pt}h2{color:#14532d;font-size:12pt;text-transform:uppercase;margin-top:16pt}h3{font-size:11pt;margin:10pt 0 2pt}li{margin:2pt 0}p{margin:4pt 0}</style>
+</head><body>
+<h1>Yifan (Jason) Yu</h1>
+<p><b>AI/ML Engineer — 3D site modelling, BIM/CAD and multi-agent systems</b></p>
+<p>Sydney, Australia | +61 405 142 777 | a0405142777@gmail.com</p>
+<p>github.com/jason660519 | jason-resume-brown.vercel.app | linkedin.com/in/yifan-yu-3162902ab</p>
+<p>Australian citizen (dual Australian/Taiwanese passports) — full work rights in Australia and Taiwan; open to global remote roles and relocation.</p>
+<h2>Summary</h2>
+<p>AI/ML engineer and Google Cloud Professional Cloud Architect who designs and ships systems end to end — architecture, backend, UI, CI/CD and deployment. Current focus: AIYO, an address-to-site-model/CAD/3D toolchain built on drone imagery and point clouds with measured, source-traced outputs; multi-agent/LLM systems routed across Anthropic, OpenAI, Gemini and local models; and computer-vision robotics on real hardware. Background spanning civil/structural design, 3D steel design, robotics operation and two decades in property — I build tools for domains I have worked in, and I measure before I claim.</p>
+<h2>Core strengths for this role</h2>
+<li><b>AI / agents:</b> Multi-agent orchestration, LiteLLM routing, AG-UI/MCP, LangChain, n8n, Dify; OpenAI GPT-4V, Anthropic Claude, Google Gemini, Ollama/local models</li>
+<li><b>3D / BIM / CAD:</b> Point-cloud site modelling, Revit, Tekla + ETABS, AutoCAD, SolidWorks, Pix4D/OpenDroneMap drone mapping, Three.js viewer, CAD generation</li>
+<li><b>Backend / data:</b> Python (FastAPI, Pydantic, uv), TypeScript, REST + SSE; PostgreSQL, MySQL, MongoDB, Supabase; crawling/ETL and observability</li>
+<li><b>Cloud / DevOps:</b> GCP, AWS, Azure, Terraform, Docker Compose, Kubernetes, GitHub Actions CI/CD; hybrid cloud</li>
+<li><b>ML / vision:</b> PyTorch, YOLO, OpenCV, camera calibration, AprilTag/ChArUco pose, on-device inference (IMX500)</li>
+<h2>Selected projects — things that run</h2>
+<h3>AIYO — address-to-site-model, CAD and 3D feasibility toolchain</h3>
+<p><i>Python, uv, JSON Schema, Three.js, GitHub Actions | github.com/jason660519/AIYO</i></p>
+<li>Turns a street address into a georeferenced existing-site model, tested development options, a CAD drawing set and an interactive 3D model for New South Wales sites.</li>
+<li>Drone imagery and point clouds become a single JSON site model validated against a published schema; poles, street trees and neighbouring roofs are extracted from the point cloud and checked against the NSW cadastre, with true-north/grid-convergence correction and explicit datum transforms.</li>
+<li>One data model drives both outputs so they cannot drift apart: a 79-sheet CAD register rendered to SVG (plans, elevations, sections, parking and compliance checks) and a browser 3D viewer with sun studies, section cuts, layer toggles and parking/access animations; clash conflicts are reported as failures.</li>
+<h3>Hivewire — agent co-routing and egress benchmarking</h3>
+<p><i>Python, FastAPI, LiteLLM, AG-UI, MCP, SSE | github.com/jason660519/Hivewire-Agent-Swarm-Harness</i></p>
+<li>Working co-routing wedge: an MCP tool server that routes web fetches through a selected egress pool by region/session profile, with an SSRF guard re-validated on every redirect hop; plugs into AG-UI/MCP runtimes without code changes.</li>
+<li>Benchmarks egress pools on success/block rate, latency and cost per successful fetch under one methodology, appending every run to a JSONL dataset and rendering an evidence package and HTML report; operations console shown on real egress data (500 requests, 238 exit IPs, 91% success).</li>
+<h3>Car &amp; Robotic Arm — computer-vision robotics on real hardware</h3>
+<p><i>Raspberry Pi 5, IMX500 AI camera, Python, OpenCV, PyTorch/YOLO | github.com/jason660519/Car-and-Robotic-Arm</i></p>
+<li>Reconstructed the undocumented NeZha driver-board command set from three vendor SDKs (Arduino, STM32, C51) and reimplemented it in Python over the Pi&#x27;s hardware I2C; verified communication, motor mapping and a first low-speed ground run on the physical robot.</li>
+<li>Verified IMX500 camera intrinsics, undistortion and still capture; AprilTag metric pose and five-frame ChArUco + AprilTag room pose with outlier rejection and JSON output.</li>
+<h3>Proxy-Crawler-System (JasonSpider) — observable data infrastructure</h3>
+<p><i>FastAPI, Python, ETL, metrics | github.com/jason660519/Proxy-Crawler-System</i></p>
+<li>Observable crawling platform combining modular crawlers, an intelligent rotating proxy pool and HTML-to-Markdown conversion behind an API service with live metrics.</li>
+<h2>Experience</h2>
+<h3>AI Freelancer / AI Systems Engineer — 2024 – Present</h3>
+<p>Design and ship AI systems end to end — architecture, backend, UI, CI/CD and deployment — across multi-agent orchestration, LLM/vision-language APIs (OpenAI GPT-4V, Anthropic Claude, Google Gemini, local models via Ollama/LiteLLM), FastAPI services, desktop/web apps and computer-vision robotics. Selected projects above; code is public on GitHub where it can be.</p>
+<h3>Structural Designer, Machine &amp; Robotics Operator — Cullen Steel, Australia — 2022 – 2023</h3>
+<p>3D steel structural design; machine and robotics coding and operation. CAD/BIM toolset across my career: Autodesk Revit, Tekla + ETABS, AutoCAD, SolidWorks; ABB Robotics RAPID.</p>
+<h3>Commercial Real Estate Consultant, Marketing Specialist &amp; Investor — Australia — 2014 – 2021</h3>
+<p>Vertical Studio (2017–2021) and Sincere Real Estate (2014–2017): client advisory, feasibility and market analysis, marketing campaigns and investment. CCIM and CRS credentialed.</p>
+<h3>Real Estate Agency Owner &amp; Investor — Taiwan — 2000 – 2014</h3>
+<p>Founded and ran a brokerage (H&amp;B Realty, ETWARM, ERA, SINYI): sales leadership, team building, negotiation and end-to-end transaction delivery. Company No. 1 in sales (2007); NT$10 million commission in a single month (2014).</p>
+<h3>QC Engineer — CMC Magnetics; Bio &amp; Chemistry Technology Specialist — Cold Spring Biotech — 1998 – 2000</h3>
+<p>Quality control and preclinical molecular imaging — the start of a career-long habit: measure against ground truth before claiming a result.</p>
+<h2>Education, certifications &amp; additional</h2>
+<li>Diploma of Civil Engineering &amp; Structural Design — National Taipei University of Technology, Taipei (1992–1997).</li>
+<li>Google Cloud Professional Cloud Architect (2024) · HashiCorp Terraform Certified Associate (2024) · GitHub Actions Certification (2024).</li>
+<li>CCIM (Certified Commercial Investment Member, No. 14968) · CRS (Certified Residential Specialist) · TED Talk Translator.</li>
+<li>Languages: English and Mandarin Chinese (Traditional Chinese writing); portfolio site published in English, Traditional and Simplified Chinese.</li>
+<li>Survey/mapping: DJI drone survey and mapping portfolio; Pix4D and OpenDroneMap (ODM) photogrammetry.</li>
+<h2>Professional highlights</h2>
+<li>Google Cloud Skills Boost: 28 GCP courses completed, 51,650 league points.</li>
+<li>Private products available for walkthrough: SayDo (local-first voice-to-action desktop pipeline, Tauri 2/Rust/React) and PocketPals (student-wellbeing app, Expo/React Native + Next.js/Supabase).</li>
+<li>Sales leadership record in Taiwan real estate: company No. 1 (2007), Top 3 (2010), NT$10 million commission in one month (2014).</li>
+<li>Trilingual portfolio site (English / Traditional Chinese / Simplified Chinese) with downloadable CV, deployed on Vercel from a public GitHub repository.</li>
+<h2>HOW I WORK</h2>
+<p>Spec-driven development and TDD; every modelling or system error becomes a regression test; status reported exactly — verified, blocked and roadmap are never blurred. Comfortable switching across modern IDE/ADE platforms (T3, Orca, Pi, Antigravity, TRAE, VS Code) and across the stack, from FastAPI backends to Tauri/Rust desktop apps.</p>
+<h2>Links</h2>
+<p>GitHub: https://github.com/jason660519 | AIYO: https://github.com/jason660519/AIYO | Resume site: https://jason-resume-brown.vercel.app | LinkedIn: https://www.linkedin.com/in/yifan-yu-3162902ab</p>
+</body></html>

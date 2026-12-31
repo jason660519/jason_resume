@@ -159,48 +159,30 @@
   }
 
   /**
-   * Porfolio isotope and filter
+   * Portfolio filter
    */
   window.addEventListener('load', () => {
     let portfolioContainer = select('.portfolio-container');
-    if (portfolioContainer) {
-      let portfolioIsotope = new Isotope(portfolioContainer, {
-        itemSelector: '.portfolio-item'
+    if (!portfolioContainer) return;
+
+    let portfolioItems = [...portfolioContainer.querySelectorAll('.portfolio-item')];
+    let portfolioFilters = select('#portfolio-flters li', true);
+
+    on('click', '#portfolio-flters li', function(e) {
+      e.preventDefault();
+      portfolioFilters.forEach(function(el) {
+        el.classList.remove('filter-active');
+      });
+      this.classList.add('filter-active');
+
+      let filter = this.getAttribute('data-filter');
+      portfolioItems.forEach(function(item) {
+        let show = filter === '*' || item.classList.contains(filter.slice(1));
+        item.classList.toggle('portfolio-hidden', !show);
       });
 
-      let portfolioFilters = select('#portfolio-flters li', true);
-
-      let relayoutPortfolio = () => portfolioIsotope.layout();
-
-      // Lazy-loaded portfolio images can finish loading after Isotope's first
-      // layout, which leaves items overlapping until the grid is re-measured.
-      portfolioContainer.querySelectorAll('img').forEach(img => {
-        if (img.complete) return;
-        img.addEventListener('load', relayoutPortfolio, { once: true });
-        img.addEventListener('error', relayoutPortfolio, { once: true });
-      });
-
-      if (document.fonts && document.fonts.ready) {
-        document.fonts.ready.then(relayoutPortfolio);
-      }
-
-      portfolioIsotope.on('arrangeComplete', function() {
-        AOS.refresh()
-      });
-
-      on('click', '#portfolio-flters li', function(e) {
-        e.preventDefault();
-        portfolioFilters.forEach(function(el) {
-          el.classList.remove('filter-active');
-        });
-        this.classList.add('filter-active');
-
-        portfolioIsotope.arrange({
-          filter: this.getAttribute('data-filter')
-        });
-      }, true);
-    }
-
+      AOS.refresh();
+    }, true);
   });
 
   /**
