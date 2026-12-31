@@ -36,6 +36,7 @@
   gap: 16px;
   margin-bottom: 18px;
 }
+.ev-feature-media figure:only-child { grid-column: 1 / -1; }
 .ev-feature-media figure {
   margin: 0;
   min-width: 0;
@@ -83,3 +84,5 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+.ev-feature #showcase { padding-top: 1rem; margin-bottom: 1rem; max-width: 85%; }
