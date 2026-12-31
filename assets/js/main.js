@@ -92,6 +92,7 @@
    */
   on('click', '.mobile-nav-toggle', function(e) {
     select('body').classList.toggle('mobile-nav-active')
+    this.setAttribute('aria-expanded', document.body.classList.contains('mobile-nav-active'))
     this.classList.toggle('bi-list')
     this.classList.toggle('bi-x')
   })
@@ -107,6 +108,7 @@
       if (body.classList.contains('mobile-nav-active')) {
         body.classList.remove('mobile-nav-active')
         let navbarToggle = select('.mobile-nav-toggle')
+        navbarToggle.setAttribute('aria-expanded', 'false')
         navbarToggle.classList.toggle('bi-list')
         navbarToggle.classList.toggle('bi-x')
       }
@@ -168,12 +170,25 @@
     let portfolioItems = [...portfolioContainer.querySelectorAll('.portfolio-item')];
     let portfolioFilters = select('#portfolio-flters li', true);
 
+    portfolioFilters.forEach(filter => {
+      filter.tabIndex = 0
+      filter.setAttribute('role', 'button')
+      filter.setAttribute('aria-pressed', filter.classList.contains('filter-active'))
+      filter.addEventListener('keydown', event => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault()
+          filter.click()
+        }
+      })
+    })
     on('click', '#portfolio-flters li', function(e) {
       e.preventDefault();
       portfolioFilters.forEach(function(el) {
         el.classList.remove('filter-active');
+        el.setAttribute('aria-pressed', 'false');
       });
       this.classList.add('filter-active');
+      this.setAttribute('aria-pressed', 'true');
 
       let filter = this.getAttribute('data-filter');
       portfolioItems.forEach(function(item) {
