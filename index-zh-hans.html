@@ -98,9 +98,9 @@
         <a class="scrollto" href="#contact">联系我</a>
       </div>
     </div>
-    <a class="model" href="#engineering">
+    <a class="model" href="#showcase">
       <img src="assets/img/projects/feasibility-hero.jpg" alt="Concept model of an apartment building and street access">
-      <span>AIYO · 3D site modelling <b>↓</b></span>
+      <span>AIYO · Watch the 58s film <b>↓</b></span>
     </a>
   </section>
 
@@ -352,22 +352,16 @@
             <li><strong>02 / Model</strong>Validate the site geometry against a shared JSON schema.</li>
             <li><strong>03 / Check</strong>Generate SVG drawings and a Three.js model, then review clashes and visual changes.</li>
           </ol>
-          <h4>Testing a car lift on a narrow site</h4>
+          <h4 id="showcase">Parking without a ramp</h4>
           <div class="ev-feature-media">
             <figure>
-              <video controls muted loop playsinline preload="none" width="1920" height="1080"
-                poster="assets/video/aiyo-ev-lift-ground.jpg" data-src="assets/video/aiyo-ev-lift-ground.mp4"
-                >动画：自动驾驶电动车沿车道驶入并由车用升降机下降</video>
-              <figcaption>地面层：电动车直线驶入，在等候区暂停后进入车用升降机。</figcaption>
-            </figure>
-            <figure>
-              <video controls muted loop playsinline preload="none" width="1920" height="1080"
-                poster="assets/video/aiyo-ev-lift-b1.jpg" data-src="assets/video/aiyo-ev-lift-b1.mp4"
-                >动画：地下室剖视，电动车由升降机直行、横移后驶入车位</video>
-              <figcaption>地下一层：电动车离开升降机，自行驶入指定车位。</figcaption>
+              <video controls playsinline preload="none" width="1920" height="1080"
+                aria-label="AIYO overview. Basement parking on a narrow site, narrated in English with captions"
+                poster="assets/video/aiyo-ev-lift-ground.jpg"
+                src="https://aiyo-site.vercel.app/assets/aiyo-product-showcase.mp4"></video>
+              <figcaption>AIYO · 58 seconds · English narration and captions. This concept simulation follows a car from the street to a basement bay via a car lift.</figcaption>
             </figure>
           </div>
-          <p class="ev-feature-caption">These simulations test the route from the street to a basement bay without a ramp. The vehicle motion illustrates a design concept.</p>
           <a class="hero-btn" href="mailto:a0405142777@gmail.com?subject=AIYO%20technical%20walkthrough">Request a technical walkthrough</a>
           <a class="hero-btn" href="https://aiyo-site.vercel.app/" target="_blank" rel="noopener">View AIYO ↗</a>
         </article></div>
@@ -566,7 +560,6 @@
   <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
 
   <script src="assets/js/main.js"></script>
-  <script src="assets/js/featured-video.js" defer></script>
 
   <script>
     document.getElementById('contactForm').addEventListener('submit', async function(e) {
