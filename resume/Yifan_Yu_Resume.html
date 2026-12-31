@@ -1,37 +1,50 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Yifan (Jason) Yu — Resume</title>
-<style>@page{size:A4;margin:15mm}body{font-family:Helvetica,Arial,sans-serif;font-size:10.5pt;line-height:1.45;color:#1a1a1a;max-width:180mm;margin:0 auto}h1{font-size:22pt;margin-bottom:2pt}h2{color:#14532d;font-size:12pt;text-transform:uppercase;margin-top:16pt}h3{font-size:11pt;margin:10pt 0 2pt}li{margin:2pt 0}p{margin:4pt 0}</style>
+<style>@page{size:A4;margin:15mm}body{font-family:Helvetica,Arial,sans-serif;font-size:10.5pt;line-height:1.45;color:#1a1a1a;max-width:180mm;margin:0 auto}h1{font-size:22pt;margin-bottom:2pt}h2{color:#14532d;font-size:12pt;text-transform:uppercase;margin-top:16pt}h3{font-size:11pt;margin:10pt 0 2pt}li{margin:2pt 0}p{margin:4pt 0}
+a{color:#12565c}
+@media print {
+  @page{margin:12mm 15mm}
+  body{font-size:10pt;line-height:1.29}
+  h1{margin:0}
+  h2{margin:9pt 0 3pt;font-size:11pt;border-bottom:1px solid #afc8c9}
+  h3{margin:6pt 0 2pt;font-size:10pt}
+  li{margin:1.5pt 0 1.5pt 10pt}
+  p{margin:2pt 0}
+  h2,h3{break-after:avoid}
+  h2:nth-of-type(4){break-before:page}
+}
+</style>
 </head><body>
 <h1>Yifan (Jason) Yu</h1>
-<p><b>AI/ML Engineer — 3D site modelling, BIM/CAD and multi-agent systems</b></p>
-<p>Sydney, Australia | +61 405 142 777 | a0405142777@gmail.com</p>
-<p>github.com/jason660519 | jason-resume-brown.vercel.app | linkedin.com/in/yifan-yu-3162902ab</p>
-<p>Australian citizen (dual Australian/Taiwanese passports) — full work rights in Australia and Taiwan; open to global remote roles and relocation.</p>
+<p><b>Applied AI Engineer — 3D modelling, BIM/CAD and computer vision</b></p>
+<p>Sydney, Australia | <a href="tel:+61405142777">+61 405 142 777</a> | <a href="mailto:a0405142777@gmail.com">a0405142777@gmail.com</a></p>
+<p><a href="https://github.com/jason660519">github.com/jason660519</a> | <a href="https://jason-resume-brown.vercel.app">jason-resume-brown.vercel.app</a> | <a href="https://www.linkedin.com/in/yifan-yu-3162902ab">linkedin.com/in/yifan-yu-3162902ab</a></p>
+<p>Australian citizen · Full work rights in Australia and Taiwan · Open to remote work and relocation</p>
 <h2>Summary</h2>
-<p>AI/ML engineer and Google Cloud Professional Cloud Architect who designs and ships systems end to end — architecture, backend, UI, CI/CD and deployment. Current focus: AIYO, an address-to-site-model/CAD/3D toolchain built on drone imagery and point clouds with measured, source-traced outputs; multi-agent/LLM systems routed across Anthropic, OpenAI, Gemini and local models; and computer-vision robotics on real hardware. Background spanning civil/structural design, 3D steel design, robotics operation and two decades in property — I build tools for domains I have worked in, and I measure before I claim.</p>
-<h2>Core strengths for this role</h2>
+<p>I build engineering software for property and construction. My work spans point-cloud processing, CAD generation, cloud infrastructure and computer vision on real hardware. I bring more than 20 years of property and construction experience to decisions about what to automate and how to validate the result.</p>
+<h2>Technical skills</h2>
 <li><b>AI / agents:</b> Multi-agent orchestration, LiteLLM routing, AG-UI/MCP, LangChain, n8n, Dify; OpenAI GPT-4V, Anthropic Claude, Google Gemini, Ollama/local models</li>
 <li><b>3D / BIM / CAD:</b> Point-cloud site modelling, Revit, Tekla + ETABS, AutoCAD, SolidWorks, Pix4D/OpenDroneMap drone mapping, Three.js viewer, CAD generation</li>
 <li><b>Backend / data:</b> Python (FastAPI, Pydantic, uv), TypeScript, REST + SSE; PostgreSQL, MySQL, MongoDB, Supabase; crawling/ETL and observability</li>
 <li><b>Cloud / DevOps:</b> GCP, AWS, Azure, Terraform, Docker Compose, Kubernetes, GitHub Actions CI/CD; hybrid cloud</li>
 <li><b>ML / vision:</b> PyTorch, YOLO, OpenCV, camera calibration, AprilTag/ChArUco pose, on-device inference (IMX500)</li>
-<h2>Selected projects — things that run</h2>
+<h2>Selected engineering projects</h2>
 <h3>AIYO — address-to-site-model, CAD and 3D feasibility toolchain</h3>
-<p><i>Python, uv, JSON Schema, Three.js, GitHub Actions | github.com/jason660519/AIYO</i></p>
+<p><i>Python, uv, JSON Schema, Three.js, GitHub Actions | <a href="https://aiyo-site.vercel.app">aiyo-site.vercel.app</a></i></p>
 <li>Turns a street address into a georeferenced existing-site model, tested development options, a CAD drawing set and an interactive 3D model for New South Wales sites.</li>
 <li>Drone imagery and point clouds become a single JSON site model validated against a published schema; poles, street trees and neighbouring roofs are extracted from the point cloud and checked against the NSW cadastre, with true-north/grid-convergence correction and explicit datum transforms.</li>
-<li>One data model drives both outputs so they cannot drift apart: a 79-sheet CAD register rendered to SVG (plans, elevations, sections, parking and compliance checks) and a browser 3D viewer with sun studies, section cuts, layer toggles and parking/access animations; clash conflicts are reported as failures.</li>
+<li>Generated a 79-sheet CAD register and interactive 3D views from one model. Automated checks flag geometry clashes. The viewer supports sun studies, section cuts and parking simulations.</li>
 <h3>Hivewire — agent co-routing and egress benchmarking</h3>
-<p><i>Python, FastAPI, LiteLLM, AG-UI, MCP, SSE | github.com/jason660519/Hivewire-Agent-Swarm-Harness</i></p>
-<li>Working co-routing wedge: an MCP tool server that routes web fetches through a selected egress pool by region/session profile, with an SSRF guard re-validated on every redirect hop; plugs into AG-UI/MCP runtimes without code changes.</li>
+<p><i>Python, FastAPI, LiteLLM, AG-UI, MCP, SSE | <a href="https://github.com/jason660519/Hivewire-Agent-Swarm-Harness">github.com/jason660519/Hivewire-Agent-Swarm-Harness</a></i></p>
+<li>Built an MCP tool server that routes web fetches through a selected egress pool by region/session profile, checking each redirect for SSRF risks. The routing component includes 87 offline tests. Session replay and multi-agent coordination are planned.</li>
 <li>Benchmarks egress pools on success/block rate, latency and cost per successful fetch under one methodology, appending every run to a JSONL dataset and rendering an evidence package and HTML report; operations console shown on real egress data (500 requests, 238 exit IPs, 91% success).</li>
 <h3>Car &amp; Robotic Arm — computer-vision robotics on real hardware</h3>
-<p><i>Raspberry Pi 5, IMX500 AI camera, Python, OpenCV, PyTorch/YOLO | github.com/jason660519/Car-and-Robotic-Arm</i></p>
+<p><i>Raspberry Pi 5, IMX500 AI camera, Python, OpenCV, PyTorch/YOLO | <a href="https://github.com/jason660519/Car-and-Robotic-Arm">github.com/jason660519/Car-and-Robotic-Arm</a></i></p>
 <li>Reconstructed the undocumented NeZha driver-board command set from three vendor SDKs (Arduino, STM32, C51) and reimplemented it in Python over the Pi&#x27;s hardware I2C; verified communication, motor mapping and a first low-speed ground run on the physical robot.</li>
 <li>Verified IMX500 camera intrinsics, undistortion and still capture; AprilTag metric pose and five-frame ChArUco + AprilTag room pose with outlier rejection and JSON output.</li>
 <h3>Proxy-Crawler-System (JasonSpider) — observable data infrastructure</h3>
-<p><i>FastAPI, Python, ETL, metrics | github.com/jason660519/Proxy-Crawler-System</i></p>
+<p><i>FastAPI, Python, ETL, metrics | <a href="https://github.com/jason660519/Proxy-Crawler-System">github.com/jason660519/Proxy-Crawler-System</a></i></p>
 <li>Observable crawling platform combining modular crawlers, an intelligent rotating proxy pool and HTML-to-Markdown conversion behind an API service with live metrics.</li>
 <h2>Experience</h2>
 <h3>AI Freelancer / AI Systems Engineer — 2024 – Present</h3>
@@ -56,7 +69,7 @@
 <li>Sales leadership record in Taiwan real estate: company No. 1 (2007), Top 3 (2010), NT$10 million commission in one month (2014).</li>
 <li>Trilingual portfolio site (English / Traditional Chinese / Simplified Chinese) with downloadable CV, deployed on Vercel from a public GitHub repository.</li>
 <h2>HOW I WORK</h2>
-<p>Spec-driven development and TDD; every modelling or system error becomes a regression test; status reported exactly — verified, blocked and roadmap are never blurred. Comfortable switching across modern IDE/ADE platforms (T3, Orca, Pi, Antigravity, TRAE, VS Code) and across the stack, from FastAPI backends to Tauri/Rust desktop apps.</p>
+<p>I use specifications and regression tests to document expected behaviour. For modelling changes, I compare drawing revisions and investigate geometry differences before accepting a new baseline.</p>
 <h2>Links</h2>
-<p>GitHub: https://github.com/jason660519 | AIYO: https://github.com/jason660519/AIYO | Resume site: https://jason-resume-brown.vercel.app | LinkedIn: https://www.linkedin.com/in/yifan-yu-3162902ab</p>
+<p>GitHub: <a href="https://github.com/jason660519">github.com/jason660519</a> | AIYO: <a href="https://aiyo-site.vercel.app">aiyo-site.vercel.app</a> | Resume site: <a href="https://jason-resume-brown.vercel.app">jason-resume-brown.vercel.app</a> | LinkedIn: <a href="https://www.linkedin.com/in/yifan-yu-3162902ab">linkedin.com/in/yifan-yu-3162902ab</a></p>
 </body></html>

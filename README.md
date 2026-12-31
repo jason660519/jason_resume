@@ -1,4 +1,4 @@
-# Yifan (Jason) Yu — AI/ML Engineer & Multi-Agent Systems Architect
+# Yifan (Jason) Yu — Applied AI Engineer
 
 Sydney, Australia · Open to AI/ML engineering roles · Australian citizen (dual Australian/Taiwanese passports), full work rights in Australia and Taiwan · Open to global remote roles and relocation
 
@@ -16,7 +16,7 @@ This repository is the source of my personal resume and portfolio site, deployed
 
 | Project | What it is | Stack |
 |---|---|---|
-| [AIYO](https://github.com/jason660519/AIYO) · [case study](https://jason-resume-brown.vercel.app/property-feasibility-analysis.html) | Turns a street address into a development feasibility study: point-cloud site model, CAD drawing set and interactive 3D viewer | Python, uv, JSON Schema, Three.js, GitHub Actions |
+| [AIYO](https://aiyo-site.vercel.app) · [case study](https://jason-resume-brown.vercel.app/property-feasibility-analysis.html) | Turns a street address into a development feasibility study: point-cloud site model, CAD drawing set and interactive 3D viewer | Python, uv, JSON Schema, Three.js, GitHub Actions |
 | [Hivewire — Agent Swarm Harness](https://github.com/jason660519/Hivewire-Agent-Swarm-Harness) | Agent co-routing and egress benchmarking (working wedge, 87 offline tests; full event-sourced harness designed, labelled roadmap), routed across Anthropic, OpenAI, Gemini and local models | LiteLLM, AG-UI protocol, FastAPI, SSE |
 | [Project Manager](https://github.com/jason660519/Project-Manager) | Engineering dashboard that normalises specs and dispatches work to local IDEs and AI agents | Tauri, TypeScript |
 | [Proxy-Crawler-System](https://github.com/jason660519/Proxy-Crawler-System) | Observable crawling platform with a rotating proxy pool and HTML-to-Markdown API | FastAPI, Python, metrics |
@@ -43,7 +43,7 @@ Google Cloud Professional Cloud Architect (2024) · HashiCorp Terraform Certifie
 
 ## About this site
 
-A static site (HTML, CSS, vanilla JavaScript) with five switchable themes and three languages, built from the iPortfolio template and deployed on Vercel.
+A static site (HTML, CSS, vanilla JavaScript) in three languages, built from the iPortfolio template and deployed on Vercel.
 
 | Page | File |
 |---|---|
